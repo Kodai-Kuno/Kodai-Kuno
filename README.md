@@ -1,16 +1,39 @@
-## Hi there 👋
+# 久野倖大
 
-<!--
-**Kodai-Kuno/Kodai-Kuno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+宮崎大学 工学部 2年  
+東京大学 松尾・岩澤研究室 LLMATCH オープンリサーチ型研究員
 
-Here are some ideas to get you started:
+**研究関心：** 大規模言語モデル、バイアスと公平性、医療AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+### 研究
+**医療トリアージにおけるLLMのバイアス**  
+臨床のトリアージ場面で、大規模言語モデルが偏った判断をしうるかを調べています。
+
+### 学歴
+- **宮崎大学** 工学部（2年在学中）
+
+### 研究経験
+- **東京大学 松尾・岩澤研究室** LLMATCH オープンリサーチ型研究員（2026.7〜現在）
+
+### 受講歴
+- 松尾・岩澤研究室 DL講座 修了（2026）
+- 松尾・岩澤研究室 GCI講座 修了（2026）
+- 多文化共生コーディネーター育成プログラム（2025〜2026）
+
+### 海外経験
+- マレーシア科学大学（マレーシア）短期研修（2026.9）
+- 国立順天大学（韓国）短期研修（2026.8）
+- ペンシルベニア州立インディアナ大学（米国）オンライン留学（2025.8〜9）
+
+### 学習中
+Python ・ C言語 ・ LLMの基礎 ・ 韓国語 ・ 英語
+
+### 課外活動
+- 英語サークル 部長（2025.12〜2026.10）
+- テニスサークル 幹部（2026.8〜現在）
+
+### 趣味
+夜の散歩 ・ 音楽（ILLIT） ・ 野球観戦（中日ファン） ・ 先輩や同級生との外食
 -->
