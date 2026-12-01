@@ -28,7 +28,7 @@ Investigating how large language models may produce biased judgments in clinical
 - Indiana University of Pennsylvania, USA — Online program (Aug – Sep 2025)
 
 ### Currently Learning
-Python · C · LLM fundamentals · Korean · English
+Python · C · LLM fundamentals · Cognitive biases · Korean · English
 
 ### Activities
 - President, English Club (Dec 2025 – Oct 2026)
@@ -70,7 +70,7 @@ Night walks · Music (ILLIT) · Baseball (Chunichi Dragons) · Eating out with f
 - ペンシルベニア州立インディアナ大学（米国）オンライン留学（2025.8〜9）
 
 ### 学習中
-Python ・ C言語 ・ LLMの基礎 ・ 韓国語 ・ 英語
+Python ・ C言語 ・ LLMの基礎 ・ 認知バイアス・ 韓国語 ・ 英語
 
 ### 課外活動
 - 英語サークル 部長（2025.12〜2026.10）
